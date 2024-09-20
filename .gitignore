@@ -1,0 +1,12 @@
+# Build output
+build/
+
+# KITTI data (download separately)
+data/*
+!data/.gitkeep
+
+# Generated DBoW vocabularies
+vocabulary_*.pickle
+
+__pycache__/
+*.pyc
